@@ -19,12 +19,12 @@ main {
   flex: 1 0 auto;
 }
 
-.header,
 .hero,
 .about,
 .events,
 .blog,
 .contacts,
+.bottoms,
 .cta,
 .events-page,
 .booking,
@@ -36,15 +36,41 @@ main {
   padding-inline: var(--container-padding);
 }
 
+.hero{
+    padding-top: calc(var(--header-height) + 100px); /* 40px — желаемый зазор */
+    font-family: "Lora";
+}
+
+.events{
+    display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
 .header {
+  width: 100%;
+  max-width: var(--container-width);
+  margin-inline: auto;
+  padding-inline: var(--container-padding);
   flex: 0 0 auto;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-  padding-block: 20px;
+  justify-content: center;
+  gap: 200px;
   border-bottom: 1px solid #e0e0e0;
+  background-color: #DEDEDE80;
+  position: fixed;
+}
+
+@supports (backdrop-filter: blur(20px)) {
+  .header {
+    background-color: rgba(222, 222, 222, 0.5);
+    backdrop-filter: blur(20px);
+  }
+}
+
+:root{
+  --header-height: 147px;
 }
 
 .header .logo {
@@ -54,7 +80,8 @@ main {
 }
 
 .header .logo img {
-  width: 120px;
+  width: 202px;
+  height: 147px;
 }
 
 .main-nav {
@@ -62,29 +89,40 @@ main {
   flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  gap: 28px;
+  gap: 50px;
 }
 
 .main-nav a {
-  color: #000;
+ margin: 0 25px;
+  color: #1f1e1e;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 25px;
   text-decoration: none;
-  font-size: 16px;
-  transition: opacity 0.2s;
+  transition: color 0.2s;
 }
 
 .main-nav a:hover {
-  opacity: 0.6;
+  color: #bc3324;
 }
 
 .login-btn {
-  padding: 10px 24px;
-  border: 1px solid #000;
-  border-radius: 4px;
-  background: transparent;
-  color: #000;
+  display: inline-block;
+  box-sizing: border-box;
+  padding: 15px 40px;
+  border: 1px solid #1F1E1E;
+  background-color: transparent;
+  outline: none;
+  color: #1F1E1E;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
   font-size: 16px;
+  line-height: 20px;
+  text-align: center;
+  text-decoration: none;
+  transition: color 0.2s, background-color 0.2s, border-color 0.2s;
+  overflow: hidden;
   cursor: pointer;
-  transition: background 0.2s, color 0.2s;
 }
 
 .login-btn:hover {
@@ -92,19 +130,22 @@ main {
   color: #fff;
 }
 
-.hero,
 .about,
 .events,
 .blog,
 .contacts,
+.bottoms,
 .cta,
 .events-page {
   display: flex;
   flex-direction: column;
+  flex-wrap: wrap;
   align-items: center;
   gap: var(--gap);
   padding-block: var(--section-padding-y);
+  
 }
+
 
 .hero-title,
 .hero-subtitle {
@@ -130,9 +171,11 @@ main {
   border: 1px solid #000;
   border-radius: 4px;
   background: transparent;
-  font-size: 16px;
+  font-size: 18px;
   cursor: pointer;
   transition: background 0.2s, color 0.2s;
+  font-family: 'Open Sans';
+
 }
 
 .hero-actions button:hover {
@@ -147,14 +190,31 @@ main {
   flex-direction: column;
   align-items: center;
   gap: 20px;
-  max-width: 800px;
+  width: 100%;
+  max-width: 1250px;
+}
+
+.project-title{
+  font-family: "Open Sans";
+  text-align: left;
+  display: flex;
+  justify-content: left;
+  flex-wrap: wrap;
+  width: 100%;
+}
+.project-text{
+  text-align: left;
+  display: flex;
+  justify-content: right;
+  flex-wrap: wrap-reverse;
+  width: 100%;
 }
 
 .about-gallery {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 24px;
+  gap: 41px;
 }
 
 .about-projects nav {
@@ -162,6 +222,39 @@ main {
   justify-content: center;
   align-items: center;
   gap: 12px;
+}
+
+.listing{
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 1414px;
+  margin: 0 auto;
+  padding-left: 40px;
+  padding-right: 40px;
+}
+
+.about{
+  padding-top: 170px;
+}
+
+.section-title{
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: 624px;
+  padding: 7px 45px 9px;
+  background-color: #1F1E1E;
+  color: #fff;
+  font-family: "Lora", serif;
+  font-weight: 500;
+  font-size: 36px;
+  line-height: 1.28;
+  text-align: center;
+  text-transform: uppercase;
 }
 
 .events-list {
@@ -175,27 +268,18 @@ main {
 .event-card {
   display: flex;
   flex-direction: column;
-  align-items: center;
+  align-items:baseline;
+  flex-wrap: wrap;
   gap: 15px;
   max-width: 360px;
   padding: 20px;
-  border: 1px solid #e0e0e0;
-  border-radius: 8px;
-  background: #fff;
-  text-align: center;
-  transition: box-shadow 0.2s, transform 0.2s;
-}
-
-.event-card:hover {
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
-  transform: translateY(-2px);
+  text-align: left;
 }
 
 .event-card img {
-  width: 100%;
-  height: 200px;
+  width: 406px;
+  height: 434px;
   object-fit: cover;
-  border-radius: 4px;
 }
 
 .event-card h3 {
@@ -254,6 +338,10 @@ main {
   transition: background 0.2s, color 0.2s;
 }
 
+.blog{
+  gap: 60px;
+}
+
 .events > button:hover,
 .blog__all:hover {
   background: #000;
@@ -263,6 +351,7 @@ main {
 .blog__post {
   width: 100%;
   max-width: 800px;
+  
 }
 
 .post {
@@ -324,14 +413,15 @@ main {
   height: 16px;
 }
 
-.contacts__wrapper {
+.contacts__wrapper,
+.bottom__wrapper {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 40px;
+  flex-direction: column; /* выстраивает элементы в строку */
+  justify-content: center; /* центрирует элементы по горизонтали */
+  align-items: center; /* выравнивает элементы по центру по вертикали */
+  gap: 35px;
   width: 100%;
 }
-
 .contacts__info {
   display: flex;
   flex-direction: column;
@@ -348,28 +438,51 @@ main {
   gap: 12px;
 }
 
-.contacts__icon {
-  width: 24px;
-  height: 24px;
+
+.bottom__info {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 50px;
+  width: 100%;
 }
 
-.contacts__details {
+
+.bottom__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+
+.contacts__icon,
+.bottom__icon {
+  width: 110px;
+  height: 110px;
+}
+
+.contacts__details,
+.bottom__details {
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 6px;
 }
 
-.contacts__title {
+.contacts__title,
+.bottom__title {
   margin: 0;
   font-size: 18px;
   font-weight: 500;
 }
 
-.contacts__subtitle {
+.contacts__subtitle,
+.bottom__subtitle {
   margin: 0;
   font-size: 14px;
   font-weight: 400;
+  max-width: 401px;
   color: #555;
 }
 
@@ -402,8 +515,7 @@ main {
   flex: 0 0 auto;
   margin-top: auto;
   width: 100%;
-  background: #1a1a1a;
-  color: #fff;
+  color: #1a1a1a;
   padding-block: 60px 40px;
 }
 
@@ -414,7 +526,7 @@ main {
   gap: 40px;
   padding-bottom: 50px;
   margin-bottom: 40px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  border-bottom: 1px solid #1a1a1a;
 }
 
 .footer__bottom {
@@ -443,7 +555,7 @@ main {
 }
 
 .footer__menu-link {
-  color: #fff;
+  color: #1a1a1a;
   text-decoration: none;
   font-size: 16px;
 }
@@ -486,7 +598,7 @@ main {
 .footer__input {
   flex: 1 1 240px;
   padding: 15px 20px;
-  border: 1px solid rgba(255, 255, 255, 0.3);
+  border: 1px solid #1a1a1a;
   border-radius: 4px;
   background: transparent;
   color: #fff;
@@ -495,15 +607,15 @@ main {
 }
 
 .footer__input::placeholder {
-  color: rgba(255, 255, 255, 0.5);
+  color: #1a1a1a;
 }
 
 .footer__submit {
   padding: 15px 30px;
   border: none;
   border-radius: 4px;
-  background: #fff;
-  color: #000;
+  background: #1a1a1a;
+  color: #fff;
   font-size: 16px;
   cursor: pointer;
 }
@@ -521,7 +633,7 @@ main {
 
 .footer__label {
   font-size: 13px;
-  color: rgba(255, 255, 255, 0.7);
+  color: #1a1a1a;
 }
 
 .footer__copyright {
@@ -534,7 +646,7 @@ main {
 .footer__copyright-text {
   margin: 0;
   font-size: 14px;
-  color: rgba(255, 255, 255, 0.7);
+  color: #1a1a1a;
 }
 
 .footer__legal {
@@ -546,7 +658,7 @@ main {
 
 .footer__legal-link {
   font-size: 13px;
-  color: rgba(255, 255, 255, 0.7);
+  color:#1a1a1a;
   text-decoration: none;
 }
 
@@ -567,8 +679,11 @@ main {
 
 .footer__dev {
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
   align-items: center;
+  justify-content: right;
+  width: 100%;
+  max-width: 1300px;
   gap: 10px;
 }
 
@@ -576,7 +691,7 @@ main {
   margin: 0;
   font-size: 13px;
   font-weight: 400;
-  color: rgba(255, 255, 255, 0.7);
+  color: #1a1a1a;
 }
 
 .footer__dev-logo {
@@ -788,6 +903,83 @@ main {
   font-size: 22px;
   font-weight: 600;
   text-align: right;
+}
+
+
+/* Внешний контейнер (для скролла на мобильных) */
+.grid-wrapper {
+    max-width: 1000px;
+    margin: 0 auto;
+    overflow-x: auto; /* Добавляет горизонтальный скролл, если экран узкий */
+}
+
+/* Сам Grid-контейнер */
+.pricing-grid {
+    display: grid;
+    /* 4 колонки: первая широкая (2fr), остальные три равные (1fr) */
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    min-width: 700px; /* Чтобы таблица не сжималась слишком сильно */
+}
+
+/* Общие стили для всех ячеек (простых div) */
+.cell {
+    padding: 20px;
+    border-right: 1px solid #eaeaea;
+    border-bottom: 1px solid #eaeaea;
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+/* --- Стили для первой строки (Заголовки) --- */
+.header-cell {
+    justify-content: center;
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    color: #000;
+    padding-top: 40px;
+    padding-bottom: 30px;
+    font-size: 15px;
+}
+
+/* Пустая ячейка в левом верхнем углу */
+.empty-top-left {
+    /* У нее просто остаются базовые границы */
+}
+
+/* --- Стили для первой колонки (Названия услуг) --- */
+.feature-cell {
+    justify-content: flex-start;
+    font-weight: 300;
+    color: #333;
+}
+
+/* --- Стили для колонок с ценами --- */
+.price-cell {
+    justify-content: center;
+    font-weight: 600;
+    color: #000;
+}
+
+/* --- Стили для ячеек с иконками --- */
+.icon-cell {
+    justify-content: center;
+}
+
+/* Создание иконки галочки через CSS псевдоэлемент */
+.icon-cell.has-icon::after {
+    content: '';
+    display: block;
+    width: 22px;
+    height: 22px;
+    /* Встроенная SVG-иконка (черный круг с белой галочкой) */
+    background-image: url('../img/selected-icon.svg');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
 }
 
 @media (max-width: 992px) {

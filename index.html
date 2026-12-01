@@ -6,7 +6,7 @@
   <title>Lenni Art</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body style="background-image: url(img/noise.png);">
 
   <header class="header">
     <div class="logo">
@@ -17,20 +17,21 @@
       <a href="#blog">Блог</a>
       <a href="#about">О нас</a>
       <a href="#contacts">Контакты</a>
-      <button type="button" class="login-btn">Войти</button>
+     
     </nav>
+     <button type="button" class="login-btn">Войти</button>
   </header>
 
   <main>
     <section class="hero">
-      <h1 class="hero-title">АРТ-ПРОСТРАНСТВО</h1>
-      <img src="img/hero-bg.jpg" alt="LENNI">
-      <h2 class="hero-subtitle">ДЛЯ ЛЮДЕЙ, ГОРЯЩИХ СЕРДЦЕМ И ДЕЛОМ <br> МЕСТО ДЛЯ НАСТОЯЩЕГО</h2>
+      <h1 class="hero-title" style="padding-bottom: 70.5px;">АРТ-ПРОСТРАНСТВО</h1>
+      <img src="img/hero-bg.svg" alt="LENNI">
+      <h1 class="hero-subtitle" style="padding-top: 70px;">ДЛЯ ЛЮДЕЙ, ГОРЯЩИХ СЕРДЦЕМ И ДЕЛОМ <br> МЕСТО ДЛЯ НАСТОЯЩЕГО</h2>
 
-      <div class="hero-actions">
+      <div class="hero-actions" style="padding-top: 90px;">
         <h3>Я ХОЧУ:</h3>
         <nav>
-          <button type="button">Провести мероприятие</button>
+          <button type="button" style="background-color: brown; color: white">Провести мероприятие</button>
           <button type="button">Стать арендатором</button>
         </nav>
       </div>
@@ -39,9 +40,9 @@
     <section id="about" class="about">
       <h2 class="section-title">О НАС</h2>
 
-      <div class="about-project">
-        <h2>Проект "Millennials"</h2>
-        <p>Вдохновлен молодыми идейными людьми, увлеченными творчеством, <br>
+      <div class="about-project" style="padding-top: 100px; padding-bottom: 80px;">
+        <h1 class="project-title">Проект "Millennials"</h1>
+        <p class="project-text">Вдохновлен молодыми идейными людьми, увлеченными творчеством, <br>
            эмоциями и желанием сделать мир лучше, проявить себя. У них есть талант <br>
            и стремление, у нас возможность помочь им воплотить их мечту в реальность.
         </p>
@@ -49,12 +50,12 @@
 
       <div class="about-gallery">
         <img src="img/about-1.jpg" alt="Концерт в арт-пространстве">
-        <img src="img/about-2.jpg" alt="Выставка в арт-пространстве">
+        <img src="img/about-2.jpg" alt="Выставка в арт-пространстве" style="padding-top: 270px;">
       </div>
 
       <div class="about-venues">
-        <h2>Мы предоставляем площади <br> для вашего мероприятия</h2>
-        <p>И оказываем помощь с организацией, если вам это нужно <br>
+        <h1 class="project-title">Мы предоставляем площади <br> для вашего мероприятия</h1>
+        <p class="project-text">И оказываем помощь с организацией, если вам это нужно <br>
            Наша цель: вовлечь в культурную жизнь города как можно больше людей, <br>
            помочь молодым ребятам сделать первые шаги к своей мечте <br>
            и рассказать всем о том, что их волнует.
@@ -62,7 +63,7 @@
       </div>
 
       <div class="about-projects">
-        <img src="img/projects-bg.jpg" alt="Люди на мероприятии">
+        <img src="img/projects-bg.jpg" alt="Люди на мероприятии" style="display: flex; justify-content: left;">
         <p>Мы уже успешно организовали <br>
            и провели более 100 проектов. <br>
            Посмотрите как это было классно
@@ -116,14 +117,14 @@
       </div>
 
       <!-- Слайдер -->
-      <nav class="slider-controls">
+      <nav class="slider-controls" style="padding-top: 70px;">
         <button type="button" aria-label="Предыдущий слайд"><img src="img/arrow-left.svg" alt=""></button>
         <button type="button" aria-label="Следующий слайд"><img src="img/arrow-right.svg" alt=""></button>
       </nav>
-      <button type="button">Смотреть все</button>
+      <button type="button" onclick="window.location.href='events.html'">Смотреть все</button>
     </section>
 
-    <section id="blog" class="blog">
+    <section id="blog" class="blog" style="padding-top: px;">
       <h2 class="section-title">БЛОГ</h2>
 
       <!-- Пост 1 -->
@@ -162,7 +163,7 @@
       <button class="blog__all" type="button">Смотреть все</button>
     </section>
 
-    <section id="contacts" class="contacts">
+    <section id="contacts" class="contacts" style="padding-top: 90px;">
       <h2 class="section-title">КОНТАКТЫ</h2>
 
       <div class="contacts__wrapper">
@@ -186,7 +187,7 @@
           </nav>
 
           <nav class="contacts__item">
-            <img class="contacts__icon" src="img/icon-phone.svg" alt="Иконка телефона">
+            <img class="contacts__icon" src="img/icon-event.svg" alt="Иконка телефона">
             <div class="contacts__details">
               <h4 class="contacts__title">Отдел мероприятий</h4>
               <a class="contacts__link" href="tel:83822907256">8 (3822) 90-72-56</a>
@@ -212,7 +213,6 @@
   <footer class="footer">
     <div class="footer__top">
       <div class="footer__nav">
-        <img class="footer__logo" src="img/logo-footer.svg" alt="Логотип Lenni Art">
         <nav class="footer__menu">
           <a class="footer__menu-link" href="#">Календарь мероприятий</a>
           <a class="footer__menu-link" href="#">Провести мероприятие</a>
@@ -250,8 +250,8 @@
         <a class="footer__social-link" href="#" aria-label="ВКонтакте">
           <img class="footer__social-icon" src="img/icon-vk.svg" alt="VK">
         </a>
-        <a class="footer__social-link" href="#" aria-label="Telegram">
-          <img class="footer__social-icon" src="img/icon-tg.svg" alt="Telegram">
+        <a class="footer__social-link" href="#" aria-label="Max">
+          <img class="footer__social-icon" src="img/icon-max.svg" alt="Telegram">
         </a>
       </div>
 
