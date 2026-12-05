@@ -1,0 +1,112 @@
+.bottoms {
+  &__wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    width: 100%;
+  }
+
+  &__info {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 50px;
+    width: 100%;
+  }
+
+  &__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+  }
+
+  &__icon {
+    width: 110px;
+    height: 110px;
+  }
+
+  &__details {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+  }
+
+  &__title {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 500;
+  }
+
+  &__subtitle {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 400;
+    max-width: 401px;
+    color: @text-gray;
+  }
+}
+
+.grid-wrapper {
+  max-width: 1000px;
+  margin: 0 auto;
+  overflow-x: auto;
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  min-width: 700px;
+}
+
+.cell {
+  padding: 20px;
+  border-right: 1px solid #eaeaea;
+  border-bottom: 1px solid #eaeaea;
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  font-size: 14px;
+}
+
+.header-cell {
+  justify-content: center;
+  text-align: center;
+  text-transform: uppercase;
+  font-weight: 500;
+  color: @black;
+  padding-top: 40px;
+  padding-bottom: 30px;
+  font-size: 15px;
+}
+
+.feature-cell {
+  justify-content: flex-start;
+  font-weight: 300;
+  color: #333;
+}
+
+.price-cell {
+  justify-content: center;
+  font-weight: 600;
+  color: @black;
+}
+
+.icon-cell {
+  justify-content: center;
+
+  &.has-icon::after {
+    content: '';
+    display: block;
+    width: 22px;
+    height: 22px;
+    background-image: url('/assets/images/selected-icon.svg');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+  }
+}

@@ -1,0 +1,64 @@
+.header {
+  .container();
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 111px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  background-color: rgba(222, 222, 222, 0.5);
+  backdrop-filter: blur(20px);
+  padding-inline: 217px;
+  z-index: 100;
+
+  &__logo {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+
+    img {
+      height: 111px;
+      width: auto;
+    }
+  }
+
+  &__nav {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+
+    a {
+      color: @black;
+      font-family: @font1;
+      font-weight: 600;
+      font-size: 18px;
+      text-decoration: none;
+      transition: color 0.2s;
+
+      &:hover {
+        color: @red;
+      }
+    }
+  }
+}
+
+.login-btn {
+  padding: 15px 40px;
+  border: 1px solid @black;
+  background: transparent;
+  color: @black;
+  font-family: @font1;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.2s;
+
+  &:hover {
+    background: @black;
+    color: @white;
+  }
+}

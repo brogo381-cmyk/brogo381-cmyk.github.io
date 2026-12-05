@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lenni Art</title>
+  <link rel="stylesheet" href="/styles/styles.min.css">
+</head>
+
+<body>
+  <header class="header">
+    <div class="header__logo">
+      <a href="index.html">
+        <img src="/assets/images/logo.svg" alt="Логотип Lenni Art">
+      </a>
+    </div>
+    <nav class="header__nav main-nav">
+      <a href="#events">Мероприятия</a>
+      <a href="#blog">Блог</a>
+      <a href="#about">О нас</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <button type="button" class="login-btn">Войти</button>
+  </header>
+
+  <main>
+    <section id="events" class="events-page">
+      <h2 class="section-title">МЕРОПРИЯТИЯ</h2>
+
+      <div class="events-list">
+        <article class="event-card">
+          <img src="/assets/images/event-1.jpg" alt="Альбом Nirvana" class="event-card__img">
+          <h3 class="event-card__title">Собираемся и слушаем альбом Nirvana. Nirvana</h3>
+          <p class="event-card__desc">Этот третий альбом группы, выпущенный после смерти Курта Кобейна и первый, содержащий студийный материал.</p>
+          <div class="event-card__meta">
+            <time datetime="@datetime">07.12.2026</time>
+            <span>|</span>
+            <time>начало 18.00</time>
+          </div>
+        </article>
+        <article class="event-card">
+          <img src="/assets/images/event-2.jpg" alt="Подкаст HowStuffWorks" class="event-card__img">
+          <h3 class="event-card__title">Есть тема, нужно обсудить с HowStuffWorks</h3>
+          <p class="event-card__desc">Один из самых популярных подкастов в мире. В нём авторы объясняют, как устроены разные вещи.</p>
+          <div class="event-card__meta">
+            <time datetime="@datetime">14.12.2026</time>
+            <span>|</span>
+            <time>начало 18.00</time>
+          </div>
+        </article>
+        <article class="event-card">
+          <img src="/assets/images/event-3.jpg" alt="The Best of Sade" class="event-card__img">
+          <h3 class="event-card__title">Вечер | The Best of Sade</h3>
+          <p class="event-card__desc">Музыка группы имеет эклектичный характер, сочетая в себе элементы музыки соул, джаза, ритм-блюза и фанка.</p>
+          <div class="event-card__meta">
+            <time datetime="@datetime">16.12.2026</time>
+            <span>|</span>
+            <time>начало 20.00</time>
+          </div>
+        </article>
+        <article class="event-card">
+          <img src="/assets/images/event-4.jpg" alt="Выставка Малевича" class="event-card__img">
+          <h3 class="event-card__title">Выставка Малевича в Томске</h3>
+          <p class="event-card__desc">Это будет самая полная выставка с 1988 года, того времени, когда впервые заговорили о Малевиче. Экспозиция займёт два этажа павильона.</p>
+          <div class="event-card__meta">
+            <time datetime="@datetime">23.12.2026</time>
+            <span>|</span>
+            <time>начало 20.00</time>
+          </div>
+        </article>
+        <article class="event-card">
+          <img src="/assets/images/event-5.png" alt="Мастер — класс" class="event-card__img">
+          <h3 class="event-card__title">Мастер — класс по студийной съемке от Tatler</h3>
+          <p class="event-card__desc">Фотографы издания расскажут, как им удается создавать потрясающие кадры и что может испортить весь процесс.</p>
+          <div class="event-card__meta">
+            <time datetime="@datetime">25.12.2026</time>
+            <span>|</span>
+            <time>начало 13.00</time>
+          </div>
+        </article>
+        <article class="event-card">
+          <img src="/assets/images/event-6.png" alt="The Hatters" class="event-card__img">
+          <h3 class="event-card__title">Повесилимся на славу на концерте The Hatters</h3>
+          <p class="event-card__desc">Российская джипси-фолк-рок группа, основанная в 2016 году в Санкт-Петербурге. В основной состав группы входят Юрий Музыченко.</p>
+          <div class="event-card__meta">
+            <time datetime="@datetime">27.12.2026</time>
+            <span>|</span>
+            <time>начало 10.00</time>
+          </div>
+        </article>
+      </div>
+
+      <button type="button" class="btn">Показать еще</button>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__nav">
+        <img class="footer__logo" src="/assets/images/logo-footer.svg" alt="Логотип Lenni Art">
+        <nav class="footer__menu">
+          <a class="footer__menu-link" href="#">Календарь мероприятий</a>
+          <a class="footer__menu-link" href="#">Провести мероприятие</a>
+          <a class="footer__menu-link" href="#">Стать арендатором</a>
+          <a class="footer__menu-link" href="#">Наши проекты</a>
+          <a class="footer__menu-link" href="#">Контакты</a>
+        </nav>
+      </div>
+
+      <div class="footer__subscribe">
+        <h5 class="footer__subscribe-title">Подпишись и будь в курсе происходящего</h5>
+        <form class="footer__form" action="#" method="post">
+          <div class="footer__subscribe-form">
+            <input class="footer__input" type="email" name="email" placeholder="Email" required>
+            <button class="footer__submit" type="submit">Подписаться</button>
+          </div>
+          <div class="footer__agreement">
+            <input class="footer__checkbox" type="checkbox" id="agree" name="agree" required>
+            <label class="footer__label" for="agree">Согласен на обработку персональных данных</label>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="footer__copyright">
+        <p class="footer__copyright-text">© Millennials 2025</p>
+        <nav class="footer__legal">
+          <a class="footer__legal-link" href="#">Политика конфиденциальности</a>
+          <a class="footer__legal-link" href="#">Cookies</a>
+        </nav>
+      </div>
+
+      <div class="footer__socials">
+        <a class="footer__social-link" href="#" aria-label="ВКонтакте">
+          <img class="footer__social-icon" src="/assets/images/icon-vk.svg" alt="VK">
+        </a>
+        <a class="footer__social-link" href="#" aria-label="Telegram">
+          <img class="footer__social-icon" src="/assets/images/icon-tg.svg" alt="Telegram">
+        </a>
+      </div>
+
+      <div class="footer__dev">
+        <h5 class="footer__dev-title">Создание и продвижение</h5>
+        <img class="footer__dev-logo" src="/assets/images/logo-dignity.svg" alt="Логотип Dignity">
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

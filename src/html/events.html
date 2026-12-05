@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+@@include('blocks/head.html')
+
+<body>
+  @@include('blocks/page-header.html')
+
+  <main>
+    <section id="events" class="events-page">
+      <h2 class="section-title">МЕРОПРИЯТИЯ</h2>
+
+      <div class="events-list">
+        @@loop('blocks/event-card.html', [
+          {
+            "img": "/assets/images/event-1.jpg",
+            "alt": "Альбом Nirvana",
+            "title": "Собираемся и слушаем альбом Nirvana. Nirvana",
+            "desc": "Этот третий альбом группы, выпущенный после смерти Курта Кобейна и первый, содержащий студийный материал.",
+            "datetime": "2026-12-07",
+            "date": "07.12.2026",
+            "time": "18.00"
+          },
+          {
+            "img": "/assets/images/event-2.jpg",
+            "alt": "Подкаст HowStuffWorks",
+            "title": "Есть тема, нужно обсудить с HowStuffWorks",
+            "desc": "Один из самых популярных подкастов в мире. В нём авторы объясняют, как устроены разные вещи.",
+            "datetime": "2026-12-14",
+            "date": "14.12.2026",
+            "time": "18.00"
+          },
+          {
+            "img": "/assets/images/event-3.jpg",
+            "alt": "The Best of Sade",
+            "title": "Вечер | The Best of Sade",
+            "desc": "Музыка группы имеет эклектичный характер, сочетая в себе элементы музыки соул, джаза, ритм-блюза и фанка.",
+            "datetime": "2026-12-16",
+            "date": "16.12.2026",
+            "time": "20.00"
+          },
+          {
+            "img": "/assets/images/event-4.jpg",
+            "alt": "Выставка Малевича",
+            "title": "Выставка Малевича в Томске",
+            "desc": "Это будет самая полная выставка с 1988 года, того времени, когда впервые заговорили о Малевиче. Экспозиция займёт два этажа павильона.",
+            "datetime": "2026-12-23",
+            "date": "23.12.2026",
+            "time": "20.00"
+          },
+          {
+            "img": "/assets/images/event-5.png",
+            "alt": "Мастер — класс",
+            "title": "Мастер — класс по студийной съемке от Tatler",
+            "desc": "Фотографы издания расскажут, как им удается создавать потрясающие кадры и что может испортить весь процесс.",
+            "datetime": "2026-12-25",
+            "date": "25.12.2026",
+            "time": "13.00"
+          },
+          {
+            "img": "/assets/images/event-6.png",
+            "alt": "The Hatters",
+            "title": "Повесилимся на славу на концерте The Hatters",
+            "desc": "Российская джипси-фолк-рок группа, основанная в 2016 году в Санкт-Петербурге. В основной состав группы входят Юрий Музыченко.",
+            "datetime": "2026-12-27",
+            "date": "27.12.2026",
+            "time": "10.00"
+          }
+        ])
+      </div>
+
+      <button type="button" class="btn">Показать еще</button>
+    </section>
+  </main>
+
+  @@include('blocks/page-footer.html')
+</body>
+</html>

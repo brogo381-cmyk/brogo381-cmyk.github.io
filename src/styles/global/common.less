@@ -1,0 +1,101 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  font-family: @font1;
+  color: @black;
+  background: @white;
+}
+
+main {
+  flex: 1 0 auto;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+a {
+  color: @black;
+  text-decoration: none;
+  outline: none;
+}
+
+// Общие контейнеры (по лекции)
+.hero,
+.about,
+.events,
+.blog,
+.contacts,
+.bottoms,
+.cta,
+.events-page,
+.booking,
+.footer__top,
+.footer__bottom {
+  .container();
+}
+
+.about,
+.events,
+.blog,
+.contacts,
+.bottoms,
+.cta,
+.events-page {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 40px;
+  padding-block: 80px;
+}
+
+// Общие кнопки
+.btn {
+  .btn-style();
+  
+  &--primary {
+    background-color: brown;
+    color: white;
+    border-color: brown;
+    
+    &:hover {
+      background-color: darken(brown, 10%);
+    }
+  }
+}
+
+.section-title {
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: 624px;
+  padding: 7px 45px 9px;
+  background-color: @black;
+  color: @white;
+  font-family: @font2;
+  font-weight: 500;
+  font-size: 36px;
+  line-height: 1.28;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.project-title {
+  font-family: @font1;
+  text-align: left;
+  width: 100%;
+}
+
+.project-text {
+  text-align: left;
+  width: 100%;
+}
