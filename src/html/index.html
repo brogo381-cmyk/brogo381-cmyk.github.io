@@ -94,41 +94,7 @@
       <button type="button" class="btn" onclick="window.location.href='events.html'">Смотреть все</button>
     </section>
 
-    <section id="blog" class="blog">
-      <h2 class="section-title">БЛОГ</h2>
-
-      <article class="post">
-        <img class="post__image" src="/assets/images/blog-1.jpg" alt="Фотосессия в театре">
-        <time class="post__date" datetime="2026-11-26">26.11.2026</time>
-        <h3 class="post__title">Фотосессия в стенах Театра драмы</h3>
-        <p class="post__text">Организовывая фотосессию для локального бренда одежды мы смогли воплотить все пожелания заказчика и у нас получилась отличная работа. Смотрите как это было.</p>
-        <button class="post__more" type="button" aria-label="Читать далее">
-          <img class="post__more-icon" src="/assets/images/arrow-right.svg" alt="">
-        </button>
-      </article>
-
-      <article class="post">
-        <img class="post__image" src="/assets/images/blog-2.jpg" alt="Выставка VR">
-        <time class="post__date" datetime="2026-11-05">05.11.2026</time>
-        <h3 class="post__title">Выставка VR в Томске</h3>
-        <p class="post__text">Клуб виртуальной реальности - это другие миры. Яркие эмоции, новый опыт, ... Мы предоставляем нашим клиентам лучший игровой VR-опыт в Томске.</p>
-        <button class="post__more" type="button" aria-label="Читать далее">
-          <img class="post__more-icon" src="/assets/images/arrow-right.svg" alt="">
-        </button>
-      </article>
-
-      <article class="post">
-        <img class="post__image" src="/assets/images/blog-3.jpg" alt="Rocking radio">
-        <time class="post__date" datetime="2026-11-01">01.11.2026</time>
-        <h3 class="post__title">Rocking radio в заброшенном ангаре</h3>
-        <p class="post__text">15 электрогенераторов, километры проводов и пару тонн света. Все это для того, чтобы организовать лучшую вечеринку года для ребят из Новосибирска.</p>
-        <button class="post__more" type="button" aria-label="Читать далее">
-          <img class="post__more-icon" src="/assets/images/arrow-right.svg" alt="">
-        </button>
-      </article>
-
-      <button class="blog__all btn" type="button">Смотреть все</button>
-    </section>
+    @@include('blocks/blog-listing.html', {"class": "home__listing"})
 
     <section id="contacts" class="contacts">
       <h2 class="section-title">КОНТАКТЫ</h2>
@@ -178,5 +144,7 @@
   </main>
 
   @@include('blocks/page-footer.html')
+
+  @@include('blocks/event-pp.html')
 </body>
 </html>
