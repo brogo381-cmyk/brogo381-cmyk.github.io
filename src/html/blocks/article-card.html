@@ -1,11 +1,19 @@
 <article class="article-card @@class">
-  <img src="@@img" alt="@@alt" class="article-card__image" />
+  <a href="#" class="article-card__link">
+    <picture class="article-card__picture">
+      <img src="@@img" alt="@@alt" class="article-card__image" />
+    </picture>
+  </a>
   <div class="article-card__content">
     <time datetime="@@datetime" class="article-card__date">@@date</time>
-    <h3 class="article-card__title">@@title</h3>
-    <p class="article-card__text">@@desc</p>
+    <a href="" class="article-card__title-link">
+      <h4 class="article-card__title">@@title</h4>
+      <span class="article-card__arrow arrow">
+         <svg class="arrow__icon" width="91" height="60">
+            <use xlink:href="/assets/images/arrow-right.svg"></use>
+         </svg>
+      </span>
+    </a>
+    <p class="article-card__description">@@desc</p>
   </div>
-  <a href="#" class="article-card__btn">
-    <img src="/assets/images/arrow-right.svg" alt="Читать далее" />
-  </a>
 </article>

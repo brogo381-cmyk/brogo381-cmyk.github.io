@@ -35,7 +35,7 @@
       <div class="hero__actions">
         <h3>Я ХОЧУ:</h3>
         <nav class="hero__nav">
-          <button type="button" class="btn btn--primary">Провести мероприятие</button>
+          <button type="button" class="btn btn__primary">Провести мероприятие</button>
           <button type="button" class="btn">Стать арендатором</button>
         </nav>
       </div>
@@ -117,15 +117,15 @@
         </article>
       </div>
 
-      <div class="slider-controls">
-        <button type="button" aria-label="Предыдущий слайд">
-          <img src="/assets/images/arrow-left.svg" alt="">
-        </button>
-        <button type="button" aria-label="Следующий слайд">
-          <img src="/assets/images/arrow-right.svg" alt="">
-        </button>
-      </div>
-      <button type="button" class="btn" onclick="window.location.href='events.html'">Смотреть все</button>
+      <nav class="slider-controls">
+        <img src="/assets/images/arrow-left.svg" alt="">
+        <img src="/assets/images/arrow-slider.svg" alt="">
+        <img src="/assets/images/arrow-right.svg" alt="">
+      </nav>
+      <a href="#" class="event-link">
+        <span>Смотреть все</span>
+        <img src="/assets/images/arrow-right.svg" alt="">
+      </a>
     </section>
 
     <section id="blog" class="blog listing home__listing">
@@ -134,41 +134,65 @@
       <div class="blog-list">
         <!-- prettier-ignore -->
         <article class="article-card @@class">
-          <img src="/assets/images/blog-1.jpg" alt="Фотосессия в театре" class="article-card__image" />
+          <a href="#" class="article-card__link">
+            <picture class="article-card__picture">
+              <img src="/assets/images/blog-1.jpg" alt="Фотосессия в театре" class="article-card__image" />
+            </picture>
+          </a>
           <div class="article-card__content">
             <time datetime="2021-11-26" class="article-card__date">26.11.2021</time>
-            <h3 class="article-card__title">Фотосессия в стенах Театра драмы</h3>
-            <p class="article-card__text">Организовывая фотосессию для локального бренда одежды мы смогли воплотить все пожелания заказчика и у нас получилась отличная работа. Смотрите как это было.</p>
+            <a href="" class="article-card__title-link">
+              <h4 class="article-card__title">Фотосессия в стенах Театра драмы</h4>
+              <span class="article-card__arrow arrow">
+                <svg class="arrow__icon" width="91" height="60">
+                  <use xlink:href="/assets/images/arrow-right.svg"></use>
+                </svg>
+              </span>
+            </a>
+            <p class="article-card__description">Организовывая фотосессию для локального бренда одежды мы смогли воплотить все пожелания заказчика и у нас получилась отличная работа. Смотрите как это было.</p>
           </div>
-          <a href="#" class="article-card__btn">
-            <img src="/assets/images/arrow-right.svg" alt="Читать далее" />
-          </a>
         </article>
         <article class="article-card @@class">
-          <img src="/assets/images/blog-2.jpg" alt="Выставка VR" class="article-card__image" />
+          <a href="#" class="article-card__link">
+            <picture class="article-card__picture">
+              <img src="/assets/images/blog-2.jpg" alt="Выставка VR" class="article-card__image" />
+            </picture>
+          </a>
           <div class="article-card__content">
             <time datetime="2021-11-05" class="article-card__date">05.11.2021</time>
-            <h3 class="article-card__title">Выставка VR в Томске</h3>
-            <p class="article-card__text">Клуб виртуальной реальности - это другие миры. Яркие эмоции, новый опыт, ... Мы предоставляем нашим клиентам лучший игровой VR-опыт в Томске.</p>
+            <a href="" class="article-card__title-link">
+              <h4 class="article-card__title">Выставка VR в Томске</h4>
+              <span class="article-card__arrow arrow">
+                <svg class="arrow__icon" width="91" height="60">
+                  <use xlink:href="/assets/images/arrow-right.svg"></use>
+                </svg>
+              </span>
+            </a>
+            <p class="article-card__description">Клуб виртуальной реальности - это другие миры. Яркие эмоции, новый опыт, ... Мы предоставляем нашим клиентам лучший игровой VR-опыт в Томске.</p>
           </div>
-          <a href="#" class="article-card__btn">
-            <img src="/assets/images/arrow-right.svg" alt="Читать далее" />
-          </a>
         </article>
         <article class="article-card @@class">
-          <img src="/assets/images/blog-3.jpg" alt="Rocking radio" class="article-card__image" />
+          <a href="#" class="article-card__link">
+            <picture class="article-card__picture">
+              <img src="/assets/images/blog-3.jpg" alt="Rocking radio" class="article-card__image" />
+            </picture>
+          </a>
           <div class="article-card__content">
             <time datetime="2021-11-01" class="article-card__date">01.11.2021</time>
-            <h3 class="article-card__title">Rocking radio в заброшенном ангаре</h3>
-            <p class="article-card__text">15 электрогенераторов, километры проводов и пару тонн света. Все это для того, чтобы организовать лучшую вечеринку года для ребят из Новосибирска.</p>
+            <a href="" class="article-card__title-link">
+              <h4 class="article-card__title">Rocking radio в заброшенном ангаре</h4>
+              <span class="article-card__arrow arrow">
+                <svg class="arrow__icon" width="91" height="60">
+                  <use xlink:href="/assets/images/arrow-right.svg"></use>
+                </svg>
+              </span>
+            </a>
+            <p class="article-card__description">15 электрогенераторов, километры проводов и пару тонн света. Все это для того, чтобы организовать лучшую вечеринку года для ребят из Новосибирска.</p>
           </div>
-          <a href="#" class="article-card__btn">
-            <img src="/assets/images/arrow-right.svg" alt="Читать далее" />
-          </a>
         </article>
       </div>
 
-      <button type="button" class="btn blog__all">Смотреть все</button>
+      <a href="#" class="listing_link link">Смотреть все</a>
     </section>
 
     <section id="contacts" class="contacts">
@@ -203,11 +227,11 @@
             </div>
           </div>
         </div>
-
         <div class="contacts__map">
           <img class="contacts__map-image" src="/assets/images/map.jpg" alt="Карта с указанием адреса: Томск, Красноармейская 146">
         </div>
       </div>
+      
     </section>
 
     <section class="cta">

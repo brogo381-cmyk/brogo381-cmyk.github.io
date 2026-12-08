@@ -1,33 +1,59 @@
 .hero {
-  padding-top: 250px; // Заменили инлайн-стиль
+  padding-top: 250px; 
   font-family: @font2;
 
   &__title {
-    padding-bottom: 70.5px; // Из инлайн-стиля
+    font-size: 45px;
+    font-weight: 400;
+    padding-bottom: 70.5px; 
     margin: 0;
+    text-align: center;
+    display: flex;
+    justify-content: center;
   }
 
-  &__img {
+  &__img{
+    display: block;
     margin: 0 auto;
+    width: 100vw;
+    max-width: 1920px;
+    height: auto;
+    margin-left: calc(50% - 50vw);      
+    margin-right: calc(50% - 50vw);     
+
   }
 
   &__subtitle {
-    padding-top: 70px; // Из инлайн-стиля
+    font-size: 45px;
+    font-weight: 400;
+    padding-top: 70px;
     margin: 0;
+    text-align: center;
+    justify-content: center;
   }
 
   &__actions {
-    padding-top: 90px; // Из инлайн-стиля
+    margin: 0;
+    padding-top: 90px;
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 16px;
+    text-align: center;
+    justify-content: center;
+    gap: 16px;    
+    &__primary{
+      &:hover{
+        color: @red;
+      }
+  }
   }
 
   &__nav {
     display: flex;
     flex-wrap: wrap;
+    align-items: center;
     justify-content: center;
-    gap: 16px;
+    padding-right: 25px;
+    gap: 106px;
   }
 }

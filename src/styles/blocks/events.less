@@ -1,3 +1,22 @@
+.events{
+  position: relative;
+  
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 100vw;
+    transform: translateX(-50%);
+    background-image: url(/assets/images/ivent-background-image.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: -1; // Push behind content
+  }
+}
+
 .events, .events-page {
   &-list {
     display: flex;
@@ -54,7 +73,7 @@
 .slider-controls {
   display: flex;
   justify-content: center;
-  gap: 16px;
+  gap: 211.5px;
   margin-top: 70px;
 
   button {
@@ -70,4 +89,19 @@
       background: #f0f0f0;
     }
   }
+}
+
+.event-link{
+  display: flex;
+  justify-content: flex-end; // Текст (и стрелка, если добавите) будут прижаты вправо внутри ссылки
+  align-items: center;
+  width: 100%;
+  max-width: 280px;        
+  text-decoration: none;
+  color: inherit;
+  font-size: 16px;
+  
+  align-self: flex-end;     // <--- ГЛАВНОЕ: прижимает саму ссылку к правому краю секции
+  margin-top: 20px;         // Немного отступим от слайдера (настройте под себя)
+  padding-right: 80px;
 }
