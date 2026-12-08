@@ -476,7 +476,7 @@ a {
   max-width: 280px;
   text-decoration: none;
   color: inherit;
-  font-size: 20px;
+  font-size: 16px;
 }
 .about__projects-link img {
   width: 60px;
@@ -521,6 +521,37 @@ a {
           justify-content: center;
   gap: 30px;
   width: 100%;
+}
+.events-page {
+  padding-top: 50px;
+}
+.page-path {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 10px;
+  width: 100%;
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 187px 0px 0;
+}
+.page-path .page-link {
+  color: #1f1e1e;
+  text-decoration: none;
+  font-size: 16px;
+  -webkit-transition: color 0.2s;
+  transition: color 0.2s;
+}
+.page-path .page-link:hover {
+  color: #bc3324;
+}
+.page-path__separator {
+  margin: 0;
+  color: #555;
+  font-size: 16px;
 }
 .event-card {
   display: -webkit-box;
@@ -605,9 +636,6 @@ a {
   -webkit-box-pack: end;
       -ms-flex-pack: end;
           justify-content: flex-end;
-  -webkit-box-align: center;
-      -ms-flex-align: center;
-          align-items: center;
   width: 100%;
   max-width: 280px;
   text-decoration: none;

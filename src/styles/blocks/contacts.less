@@ -2,17 +2,16 @@
 
   &__wrapper {
     display: flex;
-    flex-direction: row;             // Исправлено с grid (в flexbox такого значения нет)
-    justify-content: center;  // Распределяем блоки: инфо слева, карта справа
-    align-items: flex-start;         // Исправлено с left
+    flex-direction: row;             
+    justify-content: center;  
+    align-items: flex-start;   
     width: 100%;
-    max-width: 1250px;               // Ограничиваем общую ширину
-    margin: 0 auto;                  // Центрируем саму обертку на странице
-    gap: 40px;                       // Отступ между инфо и картой
+    max-width: 1250px;              
+    margin: 0 auto;               
+    gap: 40px;                    
     padding: 0 20px;         
-    box-sizing: border-box;        // Безопасные отступы по краям
+    box-sizing: border-box;       
 
-    // Адаптив: на мобильных карта упадет под контакты
     @media (max-width: 992px) {
       flex-direction: column;
       align-items: center;
@@ -22,7 +21,7 @@
   &__info {
     display: flex;
     flex-direction: column;
-    align-items: flex-start;         // Исправлено с left
+    align-items: flex-start;        
     gap: 35px;
     width: 100%;
     max-width: 400px;
@@ -30,15 +29,15 @@
 
   &__item {
     display: flex;
-    flex-direction: row;             // Исправлено с grid
-    align-items: flex-start;         // Иконка и текст выравниваются по верхнему краю
-    gap: 20px;                       // Чуть увеличил отступ от иконки до текста
+    flex-direction: row;            
+    align-items: flex-start;       
+    gap: 20px;                      
   }
 
   &__icon {
-    width: 60px;                     // 110px может быть слишком много, подберите под макет
+    width: 60px;                     
     height: 60px;
-    flex-shrink: 0;                  // Запрещаем иконке сжиматься
+    flex-shrink: 0;                
   }
 
   &__details {
@@ -59,7 +58,7 @@
     font-size: 14px;
     font-weight: 400;
     max-width: 401px;
-    color: @text-gray; // Если переменная не работает, используйте #777
+    color: @text-gray; 
   }
 
   &__link {
@@ -76,8 +75,7 @@
     display: flex;
     justify-content: center;
     width: 100%;
-    max-width: 600px;                // Уменьшил максимальную ширину карты
-    // Убрал padding-right: 200px — он ломал сетку
+    max-width: 600px;                
     flex: 0 1 auto;
   }
 
@@ -89,10 +87,9 @@
   }
 }
 
-// Заголовок секции
 .section-title {
   display: flex;
   align-items: center;
   justify-content: center;
-  margin: 0 auto 60px auto;          // <--- ДОБАВЛЕНО: margin auto центрирует блок с max-width
+  margin: 0 auto 60px auto;         
 }

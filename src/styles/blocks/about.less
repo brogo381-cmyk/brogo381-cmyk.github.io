@@ -1,6 +1,6 @@
 .about {
   padding-top: 170px;
-  padding-bottom: 100px; // Отступ снизу для всей секции
+  padding-bottom: 100px; 
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -9,7 +9,6 @@
   // ЗАГОЛОВКИ И ТЕКСТ
   // ==========================================
   
-  // Заголовок "О НАС" (влияет только внутри .about)
   .section-title {
     font-size: 60px;        
     font-weight: 400;
@@ -43,12 +42,12 @@
     padding-bottom: 80px;
     display: flex;
     flex-direction: column;
-    align-items: flex-start;   // Выравниваем по левому краю
+    align-items: flex-start;   
     gap: 87px;
     width: 100%;
     max-width: 1250px;
-    margin: 0 auto;            // Центрируем блок на странице
-    padding-left: 20px;        // Отступ от края экрана
+    margin: 0 auto;         
+    padding-left: 20px;       
     padding-right: 20px;
   }
 
@@ -89,7 +88,7 @@
   }
 
   // ==========================================
-  // БЛОК 3: "Мы предоставляем площади" (ПО ЦЕНТРУ)
+  // БЛОК 3: "Мы предоставляем площади" 
   // ==========================================
   &__venues {
     display: flex;
@@ -106,7 +105,7 @@
 
     .project-title,
     .project-text {
-      text-align: left; // Центрируем сам текст
+      text-align: left; 
     }
     .project-text{
       margin: 0;
@@ -121,13 +120,13 @@
   // ==========================================
   &__projects {
     display: flex;
-    flex-direction: row;       // Картинка и текст в строку
-    align-items: center;       // Центрируем по вертикали
+    flex-direction: row;      
+    align-items: center;     
     justify-content: space-between; 
-    gap: 60px;                 // Расстояние между картинкой и текстом
+    gap: 60px;                
     width: 100%;
     max-width: 1250px;
-    margin: 0 auto;            // Центрируем блок на странице
+    margin: 0 auto;           
     padding-left: 20px;
     padding-right: 20px;
 
@@ -138,27 +137,25 @@
       gap: 40px;
     }
 
-    // Левая часть: Картинка (уже с красным фоном)
     &-image {
-      width: 60%;              // Картинка занимает 60% ширины
+      width: 60%;             
       
       img {
         display: block;
         width: 100%;
-        height: auto;          // Пропорции сохраняются
+        height: auto;          
         object-fit: contain;
       }
     }
 
-    // Правая часть: Текст и кнопка
     &-content {
-      width: 35%;              // Текст занимает 35% ширины
+      width: 35%;              
       display: flex;
       flex-direction: column;
-      gap: 50px;               // Расстояние между текстом и кнопкой
+      gap: 50px;               
       
       @media (max-width: 992px) {
-        width: 100%;           // На мобильных занимает всю ширину
+        width: 100%;           
       }
 
       p {
@@ -168,23 +165,22 @@
       }
     }
 
-    // Ссылка "Смотреть" со стрелкой
     &-link {
       display: flex;
-      justify-content: space-between; // Текст слева, стрелка справа
+      justify-content: space-between; 
       align-items: center;
       width: 100%;
-      max-width: 280px;        // Ограничиваем ширину ссылки
+      max-width: 280px;       
       text-decoration: none;
       color: inherit;
-      font-size: 20px;
+      font-size: 16px;
+
 
       img {
-        width: 60px;           // Размер стрелки
+        width: 60px;           
         transition: transform 0.3s ease;
       }
 
-      // Анимация стрелки при наведении
       &:hover img {
         transform: translateX(10px); 
       }
