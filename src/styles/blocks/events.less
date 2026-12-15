@@ -136,3 +136,155 @@
   margin-top: 20px;        
   padding-right: 80px;
 }
+
+.more-event-card{
+  
+  a {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+    text-decoration: none;
+    color: inherit;
+
+    img {
+      max-height: 62px;
+      max-width: 91px;
+      height: 100%;
+      transition: transform 0.3s ease;
+    }
+    
+    &:hover img{
+        transform: translateY(10px); 
+      }
+  }
+  
+}
+
+.additional{
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 20px;
+
+
+  &__title{
+    width: 100%;
+    max-width: 868px;
+    display: flex;
+    align-self: flex-start;
+
+
+    margin: 0;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    text-align: left;
+    color: @black;
+  }
+
+  // Обертка для скролла на мобильных устройствах
+  &__table-wrapper {
+    width: 100%;
+    margin-top: 40px; // Отступ от текста
+    overflow-x: auto; // Позволяет скроллить таблицу на телефонах
+    
+    // Скрываем скроллбар для красоты (опционально)
+    &::-webkit-scrollbar {
+      height: 6px;
+    }
+    &::-webkit-scrollbar-thumb {
+      background-color: #ccc;
+      border-radius: 3px;
+    }
+  }
+}
+
+// ==========================================
+// СТИЛИ ДЛЯ ТАБЛИЦЫ ТАРИФОВ (ВНЕ .additional)
+// ==========================================
+.price-table {
+  width: 100%;
+  border-collapse: collapse; // Убираем двойные рамки
+  text-align: center;
+  min-width: 800px; // Чтобы на мобильных не сжималась в нечитаемую кашу
+
+  // Заголовки
+  &__col-title {
+    padding: 20px 15px;
+    font-size: 14px;
+    font-weight: 500;
+    text-transform: uppercase;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    width: 25%; // Равномерно распределяем 4 колонки
+  }
+
+  // Строки
+  tbody tr {
+    transition: background-color 0.2s ease;
+
+    // Чередование цветов (зебра)
+    &:nth-child(odd) {
+      background-color: rgba(0, 0, 0, 0.04); // Легкий серый фон
+    }
+    
+    // Эффект при наведении на строку
+    &:hover {
+      background-color: rgba(0, 0, 0, 0.08);
+    }
+  }
+
+  // Ячейки
+  th, td {
+    padding: 18px 15px;
+    vertical-align: middle;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  }
+
+  // Названия услуг (левая колонка)
+  &__feature {
+    text-align: left;
+    font-size: 16px;
+    font-weight: 400;
+    color: @black;
+  }
+
+  // Цены
+  &__price {
+    font-size: 16px;
+    font-weight: 600;
+    color: @black;
+  }
+
+  // Черные кружки с галочками
+  &__check {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 24px;
+    height: 24px;
+    background-color: @black; // Черный фон
+    border-radius: 50%; // Круглая форма
+    position: relative;
+
+    // Рисуем белую галочку
+    &::after {
+      content: '';
+      display: block;
+      width: 6px;
+      height: 12px;
+      border: solid @white; // Белая рамка
+      border-width: 0 2px 2px 0; // Только правая и нижняя части
+      transform: rotate(45deg); // Поворачиваем для эффекта галочки
+      margin-top: -2px; // Центрируем
+    }
+  }
+}

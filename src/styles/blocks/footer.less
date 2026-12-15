@@ -2,107 +2,141 @@
   flex: 0 0 auto;
   margin-top: auto;
   width: 100%;
+  max-width: 1250px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 60px 20px 40px;
+  box-sizing: border-box;
   color: #1a1a1a;
-  padding-block: 60px 40px;
 
+  // ==========================================
+  // ВЕРХНЯЯ ЧАСТЬ
+  // ==========================================
   &__top {
     display: flex;
     flex-direction: column;
-    align-items: center;
-    gap: 40px;
-    padding-bottom: 50px;
-    margin-bottom: 40px;
-    border-bottom: 1px solid #1a1a1a;
+    width: 100%;
+    margin-bottom: 80px;
   }
 
-  &__bottom {
+  // Верхняя горизонтальная линия (footer-vector.png)
+  &__img {
+    display: block;
+    width: 100%;       // Тянется на всю ширину контейнера
+    height: auto;
+    margin-bottom: 50px;
+  }
+
+  // Строка с меню и подпиской
+  &__row {
     display: flex;
-    flex-direction: column;
-    align-items: center;
+    justify-content: space-between;
+    align-items: flex-start;
     gap: 40px;
+    width: 100%;
   }
 
+  // Левая колонка: меню + красная линия
   &__nav {
     display: flex;
     flex-direction: column;
-    align-items: center;
-    gap: 30px;
+    align-items: flex-start;
   }
 
-  &__logo {
-    width: 130px;
+  &__menu-wrap {
+    display: flex;
+    align-items: stretch; // Красная линия растягивается по высоте меню
+    gap: 20px;
+  }
+
+  &__red-line {
+    width: 2px;
+    height: auto;
+    object-fit: cover;
+    flex-shrink: 0;
+    display: block;
   }
 
   &__menu {
     display: flex;
     flex-direction: column;
-    align-items: center;
+    align-items: flex-start;
     gap: 14px;
   }
 
   &__menu-link {
     color: #1a1a1a;
-    font-size: 16px;
+    font-size: 14px;
+    line-height: 1.3;
+    text-decoration: none;
+    transition: color 0.2s;
 
-    &:hover {
-      opacity: 0.7;
+    &:hover,
+    &--active {
+      color: @red;
     }
   }
 
+  // Правая колонка: подписка
   &__subscribe {
     display: flex;
     flex-direction: column;
-    align-items: center;
-    gap: 20px;
+    align-items: flex-start;
+    gap: 14px;
     width: 100%;
-    max-width: 500px;
+    max-width: 380px;
   }
 
   &__subscribe-title {
     margin: 0;
-    font-size: 20px;
+    font-size: 14px;
     font-weight: 500;
+    color: #1a1a1a;
   }
 
   &__form {
     display: flex;
     flex-direction: column;
-    align-items: center;
-    gap: 15px;
+    gap: 12px;
     width: 100%;
   }
 
   &__subscribe-form {
     display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 12px;
     width: 100%;
+    gap: 0; // Поле и кнопка вплотную, как на макете
   }
 
   &__input {
-    flex: 1 1 240px;
-    padding: 15px 20px;
-    border: 1px solid #1a1a1a;
-    border-radius: 4px;
-    background: transparent;
-    color: #fff;
-    font-size: 16px;
-    text-align: center;
+    flex: 1 1 auto;
+    height: 44px;
+    padding: 0 16px;
+    border: none;
+    background: #ffffff;
+    color: #1a1a1a;
+    font-size: 14px;
+    box-sizing: border-box;
 
     &::placeholder {
-      color: #1a1a1a;
+      color: #888;
+    }
+
+    &:focus {
+      outline: 2px solid @red;
     }
   }
 
   &__submit {
-    padding: 15px 30px;
+    height: 44px;
+    padding: 0 20px;
     border: none;
-    border-radius: 4px;
     background: #1a1a1a;
     color: @white;
-    font-size: 16px;
+    font-size: 14px;
+    font-weight: 500;
     cursor: pointer;
+    white-space: nowrap;
+    transition: opacity 0.2s;
 
     &:hover {
       opacity: 0.85;
@@ -111,64 +145,102 @@
 
   &__agreement {
     display: flex;
-    justify-content: center;
     align-items: center;
     gap: 10px;
+  }
+
+  &__checkbox {
+    width: 18px;
+    height: 18px;
+    margin: 0;
+    accent-color: #1a1a1a;
+    cursor: pointer;
   }
 
   &__label {
-    font-size: 13px;
-    color: #1a1a1a;
+    font-size: 12px;
+    color: #666;
+    cursor: pointer;
+  }
+
+  // ==========================================
+  // НИЖНЯЯ ЧАСТЬ
+  // ==========================================
+  &__bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 40px;
+    width: 100%;
   }
 
   &__copyright {
+    flex: 1;
     display: flex;
     flex-direction: column;
-    align-items: center;
-    gap: 10px;
+    align-items: flex-start;
+    gap: 12px;
   }
 
   &__copyright-text {
     margin: 0;
-    font-size: 14px;
+    font-size: 13px;
     color: #1a1a1a;
   }
 
   &__legal {
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
     align-items: center;
-    gap: 8px;
+    gap: 24px;
   }
 
   &__legal-link {
     font-size: 13px;
     color: #1a1a1a;
+    text-decoration: none;
+    transition: opacity 0.2s;
 
     &:hover {
-      text-decoration: underline;
+      opacity: 0.7;
     }
   }
 
   &__socials {
+    flex: 0 0 auto;
     display: flex;
+    align-items: center;
     justify-content: center;
-    gap: 15px;
+    gap: 18px;
+  }
+
+  &__social-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    transition: opacity 0.2s;
+
+    &:hover {
+      opacity: 0.8;
+    }
   }
 
   &__social-icon {
-    width: 32px;
-    height: 32px;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
   }
 
   &__dev {
+    flex: 1;
     display: flex;
     flex-direction: row;
     align-items: center;
-    justify-content: right;
-    width: 100%;
-    max-width: 1300px;
-    gap: 10px;
+    justify-content: flex-end;
+    gap: 12px;
   }
 
   &__dev-title {
@@ -179,6 +251,48 @@
   }
 
   &__dev-logo {
-    width: 100px;
+    height: 28px;
+    width: auto;
+    display: block;
+  }
+}
+
+// ==========================================
+// АДАПТИВ
+// ==========================================
+@media (max-width: 992px) {
+  .footer {
+    &__row {
+      flex-direction: column;
+      align-items: center;
+      gap: 40px;
+    }
+
+    &__subscribe {
+      align-items: center;
+      max-width: 100%;
+    }
+
+    &__agreement {
+      justify-content: center;
+    }
+
+    &__bottom {
+      flex-direction: column;
+      align-items: center;
+      gap: 30px;
+    }
+
+    &__copyright {
+      align-items: center;
+    }
+
+    &__legal {
+      justify-content: center;
+    }
+
+    &__dev {
+      justify-content: center;
+    }
   }
 }

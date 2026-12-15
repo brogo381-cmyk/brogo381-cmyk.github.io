@@ -110,3 +110,295 @@
     background-position: center;
   }
 }
+
+// ==========================================
+// БЛОК БРОНИРОВАНИЯ СТОЛИКОВ
+// ==========================================
+
+.booking {
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 0 20px 120px;
+
+  &__heading {
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0 0 30px;
+    color: @black;
+  }
+
+  &__top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 50px;
+    margin-bottom: 90px;
+  }
+
+  &__tables {
+    width: 240px;
+    flex-shrink: 0;
+  }
+
+  &__table-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  &__bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 60px;
+  }
+}
+
+// Чекбоксы выбора столиков
+.table-check {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  font-size: 14px;
+  user-select: none;
+
+  &__input {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+  }
+
+  &__box {
+    width: 20px;
+    height: 20px;
+    border: 1px solid @black;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: background 0.2s, border-color 0.2s;
+    background: transparent;
+  }
+
+  &__label {
+    transition: color 0.2s;
+    color: @black;
+  }
+
+  &--red {
+    .table-check__box {
+      border-color: @red;
+    }
+    .table-check__label {
+      color: @red;
+    }
+  }
+
+  &--black {
+    .table-check__box {
+      border-color: @black;
+    }
+    .table-check__label {
+      color: @black;
+    }
+  }
+
+  &--disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+  }
+
+  &__input:checked + .table-check__box {
+    background-color: @red;
+    border-color: @red;
+
+    &::after {
+      content: '';
+      width: 5px;
+      height: 10px;
+      border: solid @white;
+      border-width: 0 2px 2px 0;
+      transform: rotate(45deg);
+      margin-top: -2px;
+    }
+  }
+
+  &--black .table-check__input:checked + .table-check__box {
+    background-color: @black;
+    border-color: @black;
+  }
+}
+
+// Схема зала (картинка + сцена)
+.seating-map {
+  position: relative;
+  width: 780px;
+  max-width: 100%;
+  margin: 0 auto;
+  padding-top: 50px; // отступ сверху под блок «Сцена»
+  flex-shrink: 0;
+  padding-bottom: 40px;
+
+  &__stage {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 150px;
+    height: 36px;
+    background: @black;
+    color: @white;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  &__img {
+    display: block;
+    width: 780px;
+    height: 399px;
+    object-fit: contain;
+  }
+}
+
+// Итоги билетов
+.ticket-summary {
+  width: 100%;
+  max-width: 420px;
+
+  &__rows {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 30px;
+    font-size: 14px;
+    color: @black;
+  }
+
+  &__row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  &__total {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    font-weight: 600;
+    gap: 33px;
+    margin-bottom: 30px;
+    padding-top: 10px;
+    color: @black;
+  }
+
+  &__btn.btn {
+    width: 100%;
+    height: 100%;
+    max-width: 420px;
+    max-height: 52px;
+    background: @red;
+    color: @white;
+    border: none;
+    padding: 16px 24px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: opacity 0.2s;
+
+    &:hover {
+      opacity: 0.85;
+    }
+  }
+}
+
+// Легенда
+.booking__legend {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  min-width: 280px;
+}
+
+.booking-legend {
+  &__title {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0 0 14px;
+    color: @black;
+  }
+
+  &__item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 13px;
+    margin-bottom: 8px;
+    color: @black;
+  }
+
+  &__square {
+    width: 16px;
+    height: 16px;
+    display: inline-block;
+    flex-shrink: 0;
+
+    &--red { background: @red; }
+    &--black { background: @black; }
+  }
+
+  &__circles {
+    width: 24px;
+    height: 16px;
+    position: relative;
+    display: inline-block;
+    flex-shrink: 0;
+
+    &::before,
+    &::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      border: 1px solid @black;
+      background: transparent;
+    }
+    &::before { left: 0; }
+    &::after { right: 0; border-color: @red; }
+  }
+
+  &__circle-grey {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: #d0d0d0;
+    display: inline-block;
+    flex-shrink: 0;
+  }
+}
+
+// Адаптив
+@media (max-width: 992px) {
+  .booking {
+    &__top,
+    &__bottom {
+      flex-direction: column;
+      align-items: center;
+    }
+
+    &__tables {
+      width: 100%;
+      max-width: 300px;
+    }
+  }
+
+  .seating-map {
+    max-width: 100%;
+  }
+}

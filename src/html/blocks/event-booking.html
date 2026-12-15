@@ -1,0 +1,129 @@
+<section class="booking" id="booking">
+  <div class="booking__top">
+    <!-- Левая колонка: выбор столиков -->
+    <div class="booking__tables">
+      <h3 class="booking__heading">Забронировать столик</h3>
+      <div class="booking__table-list">
+        <label class="table-check table-check--red">
+          <input type="checkbox" class="table-check__input" data-table="1" data-seats="5" data-price="1400" checked>
+          <span class="table-check__box"></span>
+          <span class="table-check__label">1 стол</span>
+        </label>
+
+        <label class="table-check">
+          <input type="checkbox" class="table-check__input" data-table="2" data-seats="6" data-price="1250">
+          <span class="table-check__box"></span>
+          <span class="table-check__label">2 стол</span>
+        </label>
+
+        <label class="table-check">
+          <input type="checkbox" class="table-check__input" data-table="3" data-seats="6" data-price="1250">
+          <span class="table-check__box"></span>
+          <span class="table-check__label">3 стол</span>
+        </label>
+
+        <label class="table-check table-check--red">
+          <input type="checkbox" class="table-check__input" data-table="4" data-seats="6" data-price="1400">
+          <span class="table-check__box"></span>
+          <span class="table-check__label">4 стол</span>
+        </label>
+
+        <label class="table-check table-check--disabled">
+          <input type="checkbox" class="table-check__input" data-table="5" disabled>
+          <span class="table-check__box"></span>
+          <span class="table-check__label">5 стол</span>
+        </label>
+
+        <label class="table-check">
+          <input type="checkbox" class="table-check__input" data-table="6" data-seats="6" data-price="1250">
+          <span class="table-check__box"></span>
+          <span class="table-check__label">6 стол</span>
+        </label>
+
+        <label class="table-check table-check--red">
+          <input type="checkbox" class="table-check__input" data-table="7" data-seats="6" data-price="1400" checked>
+          <span class="table-check__box"></span>
+          <span class="table-check__label">7 стол</span>
+        </label>
+
+        <label class="table-check table-check--red">
+          <input type="checkbox" class="table-check__input" data-table="8" data-seats="4" data-price="1400">
+          <span class="table-check__box"></span>
+          <span class="table-check__label">8 стол</span>
+        </label>
+
+        <label class="table-check table-check--red">
+          <input type="checkbox" class="table-check__input" data-table="9" data-seats="4" data-price="1400">
+          <span class="table-check__box"></span>
+          <span class="table-check__label">9 стол</span>
+        </label>
+
+        <label class="table-check table-check--black">
+          <input type="checkbox" class="table-check__input" data-table="10" data-seats="4" data-price="1250" checked>
+          <span class="table-check__box"></span>
+          <span class="table-check__label">10 стол</span>
+        </label>
+
+        <label class="table-check">
+          <input type="checkbox" class="table-check__input" data-table="11" data-seats="6" data-price="1250">
+          <span class="table-check__box"></span>
+          <span class="table-check__label">11 стол</span>
+        </label>
+      </div>
+    </div>
+
+    <!-- Правая колонка: Схема зала -->
+    <div class="seating-map">
+      <div class="seating-map__stage">Сцена</div>
+      <img src="/assets/images/table-booking.png" alt="Схема рассадки столиков" class="seating-map__img">
+    </div>
+  </div>
+
+  <!-- Нижняя часть: Итоги и легенда -->
+  <div class="booking__bottom">
+    <div class="ticket-summary">
+      <h3 class="booking__heading">Ваши пригласительные билеты</h3>
+      <div class="ticket-summary__rows" id="ticketRows">
+        <div class="ticket-summary__row">
+          <span>9 шт. | 1400 ₽</span>
+          <strong>12 600 ₽</strong>
+        </div>
+        <div class="ticket-summary__row">
+          <span>4 шт. | 1250 ₽</span>
+          <strong>5 000 ₽</strong>
+        </div>
+      </div>
+      <div class="ticket-summary__total">
+        <span>Сумма</span>
+        <strong id="ticketTotal">17 600 ₽</strong>
+      </div>
+      <button type="button" class="btn ticket-summary__btn">Купить билеты</button>
+    </div>
+
+    <div class="booking__legend">
+      <div class="booking-legend">
+        <h4 class="booking-legend__title">Стоимость пригласительного билета</h4>
+        <div class="booking-legend__item">
+          <span class="booking-legend__square booking-legend__square--red"></span>
+          <span>1400 ₽ | 1 персона</span>
+        </div>
+        <div class="booking-legend__item">
+          <span class="booking-legend__square booking-legend__square--black"></span>
+          <span>1250 ₽ | 1 персона</span>
+        </div>
+      </div>
+
+      <div class="booking-legend booking-legend--note">
+        <h4 class="booking-legend__title">Примечание</h4>
+        <div class="booking-legend__item">
+          <span class="booking-legend__circles"></span>
+          <span>доступные места</span>
+        </div>
+        <div class="booking-legend__item">
+          <span class="booking-legend__circle-grey"></span>
+          <span>забронировано</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -102,33 +102,146 @@
 
       <button type="button" class="btn">Показать еще</button>
     </section>
+
+    <section class="additional">
+      <h2 class="section-title">ДОПОЛНИТЕЛЬНЫЕ УСЛУГИ</h2>
+      <p class="additional__title">
+        Перед запуском проекта, мы подготавливаем подробную смету и согласуем ее с клиентом.
+        Убедившись, что все пожеланию учтены и мы можем приступать к реализациии проекта, начинается сложная,
+        но интересная работа, результатом которой будет проведение вашего мероприятия на высшем уровне.
+      </p>
+
+      <!-- Таблица тарифов -->
+      <div class="additional__table-wrapper">
+        <table class="price-table">
+          <thead>
+            <tr>
+              <th class="price-table__col-title"></th>
+              <th class="price-table__col-title">ТАРИФ «LIGHT»</th>
+              <th class="price-table__col-title">ТАРИФ «PROMO»</th>
+              <th class="price-table__col-title">ТАРИФ «ALL STARS»</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="price-table__feature">Стоимость за час</td>
+              <td class="price-table__price">1 000 ₽</td>
+              <td class="price-table__price">3 000 ₽</td>
+              <td class="price-table__price">от 6 000 ₽</td>
+            </tr>
+            <tr>
+              <td class="price-table__feature">Ведущий мероприятия</td>
+              <td class="price-table__cell"></td>
+              <td class="price-table__cell">
+                <span class="price-table__check"></span>
+              </td>
+              <td class="price-table__cell">
+                <span class="price-table__check"></span>
+              </td>
+            </tr>
+            <tr>
+              <td class="price-table__feature">Фотосъемка</td>
+              <td class="price-table__cell">
+                <span class="price-table__check"></span>
+              </td>
+              <td class="price-table__cell">
+                <span class="price-table__check"></span>
+              </td>
+              <td class="price-table__cell">
+                <span class="price-table__check"></span>
+              </td>
+            </tr>
+            <tr>
+              <td class="price-table__feature">Видеосъемка</td>
+              <td class="price-table__cell"></td>
+              <td class="price-table__cell"></td>
+              <td class="price-table__cell">
+                <span class="price-table__check"></span>
+              </td>
+            </tr>
+            <tr>
+              <td class="price-table__feature">Организация питания</td>
+              <td class="price-table__cell"></td>
+              <td class="price-table__cell">
+                <span class="price-table__check"></span>
+              </td>
+              <td class="price-table__cell">
+                <span class="price-table__check"></span>
+              </td>
+            </tr>
+            <tr>
+              <td class="price-table__feature">Декор</td>
+              <td class="price-table__cell"></td>
+              <td class="price-table__cell"></td>
+              <td class="price-table__cell">
+                <span class="price-table__check"></span>
+              </td>
+            </tr>
+            <tr>
+              <td class="price-table__feature">Звуковое сопровождение</td>
+              <td class="price-table__cell"></td>
+              <td class="price-table__cell">
+                <span class="price-table__check"></span>
+              </td>
+              <td class="price-table__cell">
+                <span class="price-table__check"></span>
+              </td>
+            </tr>
+            <tr>
+              <td class="price-table__feature">Дополнительное освещение</td>
+              <td class="price-table__cell"></td>
+              <td class="price-table__cell"></td>
+              <td class="price-table__cell">
+                <span class="price-table__check"></span>
+              </td>
+            </tr>
+            <tr>
+              <td class="price-table__feature">Клининг</td>
+              <td class="price-table__cell"></td>
+              <td class="price-table__cell"></td>
+              <td class="price-table__cell">
+                <span class="price-table__check"></span>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
   </main>
 
   <footer class="footer">
     <div class="footer__top">
-      <div class="footer__nav">
-        <img class="footer__logo" src="/assets/images/logo-footer.svg" alt="Логотип Lenni Art">
-        <nav class="footer__menu">
-          <a class="footer__menu-link" href="#">Календарь мероприятий</a>
-          <a class="footer__menu-link" href="#">Провести мероприятие</a>
-          <a class="footer__menu-link" href="#">Стать арендатором</a>
-          <a class="footer__menu-link" href="#">Наши проекты</a>
-          <a class="footer__menu-link" href="#">Контакты</a>
-        </nav>
-      </div>
+      <!-- Верхняя линия на всю ширину контейнера -->
+      <img class="footer__img" src="/assets/images/footer-vector.png" alt="">
 
-      <div class="footer__subscribe">
-        <h5 class="footer__subscribe-title">Подпишись и будь в курсе происходящего</h5>
-        <form class="footer__form" action="#" method="post">
-          <div class="footer__subscribe-form">
-            <input class="footer__input" type="email" name="email" placeholder="Email" required>
-            <button class="footer__submit" type="submit">Подписаться</button>
+      <!-- Строка: меню слева, подписка справа -->
+      <div class="footer__row">
+        <div class="footer__nav">
+          <div class="footer__menu-wrap">
+            <img class="footer__red-line" src="/assets/images/red-footer-vector.svg" alt="">
+            <nav class="footer__menu">
+              <a class="footer__menu-link" href="#">Календарь мероприятий</a>
+              <a class="footer__menu-link footer__menu-link--active" href="#">Провести мероприятие</a>
+              <a class="footer__menu-link" href="#">Стать арендатором</a>
+              <a class="footer__menu-link" href="#">Наши проекты</a>
+              <a class="footer__menu-link" href="#">Контакты</a>
+            </nav>
           </div>
-          <div class="footer__agreement">
-            <input class="footer__checkbox" type="checkbox" id="agree" name="agree" required>
-            <label class="footer__label" for="agree">Согласен на обработку персональных данных</label>
-          </div>
-        </form>
+        </div>
+
+        <div class="footer__subscribe">
+          <h5 class="footer__subscribe-title">Подпишись и будь в курсе происходящего</h5>
+          <form class="footer__form" action="#" method="post">
+            <div class="footer__subscribe-form">
+              <input class="footer__input" type="email" name="email" placeholder="Email" required>
+              <button class="footer__submit" type="submit">Подписаться</button>
+            </div>
+            <div class="footer__agreement">
+              <input class="footer__checkbox" type="checkbox" id="agree" name="agree" required>
+              <label class="footer__label" for="agree">Согласен на обработку персональных данных</label>
+            </div>
+          </form>
+        </div>
       </div>
     </div>
 
@@ -145,8 +258,8 @@
         <a class="footer__social-link" href="#" aria-label="ВКонтакте">
           <img class="footer__social-icon" src="/assets/images/icon-vk.svg" alt="VK">
         </a>
-        <a class="footer__social-link" href="#" aria-label="Telegram">
-          <img class="footer__social-icon" src="/assets/images/icon-tg.svg" alt="Telegram">
+        <a class="footer__social-link" href="#" aria-label="MAX">
+          <img class="footer__social-icon" src="/assets/images/max.svg" alt="MAX">
         </a>
       </div>
 

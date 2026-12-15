@@ -1,26 +1,24 @@
 .hero {
-  padding-top: 250px; 
+  padding-top: 250px;
   font-family: @font2;
 
   &__title {
     font-size: 45px;
     font-weight: 400;
-    padding-bottom: 70.5px; 
+    padding-bottom: 70.5px;
     margin: 0;
     text-align: center;
     display: flex;
     justify-content: center;
   }
 
-  &__img{
+  &__img {
     display: block;
-    margin: 0 auto;
     width: 100vw;
     max-width: 1920px;
     height: auto;
-    margin-left: calc(50% - 50vw);      
-    margin-right: calc(50% - 50vw);     
-
+    margin-left: calc(50% - 50vw);
+    margin-right: calc(50% - 50vw);
   }
 
   &__subtitle {
@@ -40,20 +38,41 @@
     align-items: center;
     text-align: center;
     justify-content: center;
-    gap: 16px;    
-    &__primary{
-      &:hover{
-        color: @red;
-      }
-  }
+    gap: 16px;
   }
 
   &__nav {
     display: flex;
-    flex-wrap: wrap;
     align-items: center;
     justify-content: center;
-    padding-right: 25px;
-    gap: 106px;
+    gap: 50px;
+
+    .btn {
+      white-space: nowrap;   // текст никогда не переносится
+      flex-shrink: 0;        // кнопка не сжимается во flex-контейнере
+      width: auto;           // ширина по содержимому
+      box-sizing: border-box;
+    }
+
+    // Селектор с двойной специфичностью, чтобы перебить глобальный .btn
+    .btn__primary {
+      width: 100%;
+      max-width: 272px;
+      height: 52px;
+      background: @red;
+      color: @white;
+      border: none;
+      padding: 16px 24px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: opacity 0.2s;
+      box-sizing: border-box;
+
+      &:hover {
+        opacity: 0.85;
+        color: @white; // чтобы глобальный hover не перекрасил текст в чёрный/красный
+      }
+    }
   }
 }
