@@ -108,3 +108,51 @@ a {
   text-align: left;
   width: 100%;
 }
+
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+// Глобальные ограничения для планшетов и мобильных
+@media (max-width: 1250px) {
+  .hero, .about, .events, .blog, .contacts, .bottoms, .cta,
+  .events-page, .booking, .footer__top, .footer__bottom {
+    padding-left: 30px;
+    padding-right: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero, .about, .events, .blog, .contacts, .bottoms, .cta,
+  .events-page, .booking, .footer__top, .footer__bottom {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .section-title {
+    font-size: 28px;
+    padding: 8px 24px;
+    max-width: 100%;
+    width: auto;
+    min-width: 240px;
+  }
+}
+
+@media (max-width: 576px) {
+  .section-title {
+    font-size: 24px;
+    padding: 6px 20px;
+    min-width: 200px;
+  }
+}

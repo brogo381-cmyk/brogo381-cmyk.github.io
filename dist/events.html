@@ -15,13 +15,29 @@
         <img src="/assets/images/logo.svg" alt="Логотип Lenni Art">
       </a>
     </div>
+
     <nav class="header__nav main-nav">
-      <a href="../events.html">Мероприятия</a>
+      <a href="events.html">Мероприятия</a>
       <a href="#blog">Блог</a>
       <a href="#about">О нас</a>
       <a href="#contacts">Контакты</a>
     </nav>
-    <button type="button" class="login-btn">Войти</button>
+
+    <div class="header__actions">
+      <button type="button" class="login-btn" aria-label="Войти">
+        <span class="login-btn__text">Войти</span>
+        <svg class="login-btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="8" r="4"></circle>
+          <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"></path>
+        </svg>
+      </button>
+
+      <button type="button" class="header__burger" aria-label="Открыть меню" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
   </header>
 
   <main>
